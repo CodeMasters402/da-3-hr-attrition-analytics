@@ -1,0 +1,479 @@
+{
+  "n_employees": 1470,
+  "n_leavers": 237,
+  "n_stayers": 1233,
+  "attrition_rate": 0.1612,
+  "avg_monthly_income": 6502.93,
+  "avg_income_leavers": 4787.09,
+  "avg_income_stayers": 6832.74,
+  "avg_age": 36.92,
+  "avg_age_leavers": 33.61,
+  "avg_tenure": 7.01,
+  "avg_tenure_leavers": 5.13,
+  "by_department": [
+    {
+      "group": "Sales",
+      "n": 446,
+      "leavers": 92,
+      "attrition_rate": 0.2063
+    },
+    {
+      "group": "Human Resources",
+      "n": 63,
+      "leavers": 12,
+      "attrition_rate": 0.1905
+    },
+    {
+      "group": "Research & Development",
+      "n": 961,
+      "leavers": 133,
+      "attrition_rate": 0.1384
+    }
+  ],
+  "by_role": [
+    {
+      "group": "Sales Representative",
+      "n": 83,
+      "leavers": 33,
+      "attrition_rate": 0.3976
+    },
+    {
+      "group": "Laboratory Technician",
+      "n": 259,
+      "leavers": 62,
+      "attrition_rate": 0.2394
+    },
+    {
+      "group": "Human Resources",
+      "n": 52,
+      "leavers": 12,
+      "attrition_rate": 0.2308
+    },
+    {
+      "group": "Sales Executive",
+      "n": 326,
+      "leavers": 57,
+      "attrition_rate": 0.1748
+    },
+    {
+      "group": "Research Scientist",
+      "n": 292,
+      "leavers": 47,
+      "attrition_rate": 0.161
+    },
+    {
+      "group": "Manufacturing Director",
+      "n": 145,
+      "leavers": 10,
+      "attrition_rate": 0.069
+    },
+    {
+      "group": "Healthcare Representative",
+      "n": 131,
+      "leavers": 9,
+      "attrition_rate": 0.0687
+    },
+    {
+      "group": "Manager",
+      "n": 102,
+      "leavers": 5,
+      "attrition_rate": 0.049
+    },
+    {
+      "group": "Research Director",
+      "n": 80,
+      "leavers": 2,
+      "attrition_rate": 0.025
+    }
+  ],
+  "by_overtime": [
+    {
+      "group": "Yes",
+      "n": 416,
+      "leavers": 127,
+      "attrition_rate": 0.3053
+    },
+    {
+      "group": "No",
+      "n": 1054,
+      "leavers": 110,
+      "attrition_rate": 0.1044
+    }
+  ],
+  "by_job_satisfaction": [
+    {
+      "group": "1",
+      "n": 289,
+      "leavers": 66,
+      "attrition_rate": 0.2284
+    },
+    {
+      "group": "3",
+      "n": 442,
+      "leavers": 73,
+      "attrition_rate": 0.1652
+    },
+    {
+      "group": "2",
+      "n": 280,
+      "leavers": 46,
+      "attrition_rate": 0.1643
+    },
+    {
+      "group": "4",
+      "n": 459,
+      "leavers": 52,
+      "attrition_rate": 0.1133
+    }
+  ],
+  "by_work_life_balance": [
+    {
+      "group": "1",
+      "n": 80,
+      "leavers": 25,
+      "attrition_rate": 0.3125
+    },
+    {
+      "group": "4",
+      "n": 153,
+      "leavers": 27,
+      "attrition_rate": 0.1765
+    },
+    {
+      "group": "2",
+      "n": 344,
+      "leavers": 58,
+      "attrition_rate": 0.1686
+    },
+    {
+      "group": "3",
+      "n": 893,
+      "leavers": 127,
+      "attrition_rate": 0.1422
+    }
+  ],
+  "by_environment_satisfaction": [
+    {
+      "group": "1",
+      "n": 284,
+      "leavers": 72,
+      "attrition_rate": 0.2535
+    },
+    {
+      "group": "2",
+      "n": 287,
+      "leavers": 43,
+      "attrition_rate": 0.1498
+    },
+    {
+      "group": "3",
+      "n": 453,
+      "leavers": 62,
+      "attrition_rate": 0.1369
+    },
+    {
+      "group": "4",
+      "n": 446,
+      "leavers": 60,
+      "attrition_rate": 0.1345
+    }
+  ],
+  "by_marital_status": [
+    {
+      "group": "Single",
+      "n": 470,
+      "leavers": 120,
+      "attrition_rate": 0.2553
+    },
+    {
+      "group": "Married",
+      "n": 673,
+      "leavers": 84,
+      "attrition_rate": 0.1248
+    },
+    {
+      "group": "Divorced",
+      "n": 327,
+      "leavers": 33,
+      "attrition_rate": 0.1009
+    }
+  ],
+  "by_business_travel": [
+    {
+      "group": "Travel_Frequently",
+      "n": 277,
+      "leavers": 69,
+      "attrition_rate": 0.2491
+    },
+    {
+      "group": "Travel_Rarely",
+      "n": 1043,
+      "leavers": 156,
+      "attrition_rate": 0.1496
+    },
+    {
+      "group": "Non-Travel",
+      "n": 150,
+      "leavers": 12,
+      "attrition_rate": 0.08
+    }
+  ],
+  "by_gender": [
+    {
+      "group": "Male",
+      "n": 882,
+      "leavers": 150,
+      "attrition_rate": 0.1701
+    },
+    {
+      "group": "Female",
+      "n": 588,
+      "leavers": 87,
+      "attrition_rate": 0.148
+    }
+  ],
+  "by_job_level": [
+    {
+      "group": "1",
+      "n": 543,
+      "leavers": 143,
+      "attrition_rate": 0.2634
+    },
+    {
+      "group": "3",
+      "n": 218,
+      "leavers": 32,
+      "attrition_rate": 0.1468
+    },
+    {
+      "group": "2",
+      "n": 534,
+      "leavers": 52,
+      "attrition_rate": 0.0974
+    },
+    {
+      "group": "5",
+      "n": 69,
+      "leavers": 5,
+      "attrition_rate": 0.0725
+    },
+    {
+      "group": "4",
+      "n": 106,
+      "leavers": 5,
+      "attrition_rate": 0.0472
+    }
+  ],
+  "by_age_band": [
+    {
+      "group": "18-25",
+      "n": 123,
+      "leavers": 44,
+      "attrition_rate": 0.3577
+    },
+    {
+      "group": "26-35",
+      "n": 606,
+      "leavers": 116,
+      "attrition_rate": 0.1914
+    },
+    {
+      "group": "56-60",
+      "n": 47,
+      "leavers": 8,
+      "attrition_rate": 0.1702
+    },
+    {
+      "group": "46-55",
+      "n": 226,
+      "leavers": 26,
+      "attrition_rate": 0.115
+    },
+    {
+      "group": "36-45",
+      "n": 468,
+      "leavers": 43,
+      "attrition_rate": 0.0919
+    }
+  ],
+  "by_tenure_band": [
+    {
+      "group": "0-2 yrs",
+      "n": 342,
+      "leavers": 102,
+      "attrition_rate": 0.2982
+    },
+    {
+      "group": "3-5 yrs",
+      "n": 434,
+      "leavers": 60,
+      "attrition_rate": 0.1382
+    },
+    {
+      "group": "6-10 yrs",
+      "n": 448,
+      "leavers": 55,
+      "attrition_rate": 0.1228
+    },
+    {
+      "group": "11+ yrs",
+      "n": 246,
+      "leavers": 20,
+      "attrition_rate": 0.0813
+    }
+  ],
+  "by_income_band": [
+    {
+      "group": "<$3k",
+      "n": 395,
+      "leavers": 113,
+      "attrition_rate": 0.2861
+    },
+    {
+      "group": "$8-12k",
+      "n": 186,
+      "leavers": 29,
+      "attrition_rate": 0.1559
+    },
+    {
+      "group": "$3-5k",
+      "n": 354,
+      "leavers": 50,
+      "attrition_rate": 0.1412
+    },
+    {
+      "group": "$5-8k",
+      "n": 340,
+      "leavers": 34,
+      "attrition_rate": 0.1
+    },
+    {
+      "group": "$12k+",
+      "n": 195,
+      "leavers": 11,
+      "attrition_rate": 0.0564
+    }
+  ],
+  "by_distance_band": [
+    {
+      "group": "21-29 km",
+      "n": 204,
+      "leavers": 45,
+      "attrition_rate": 0.2206
+    },
+    {
+      "group": "11-20 km",
+      "n": 240,
+      "leavers": 48,
+      "attrition_rate": 0.2
+    },
+    {
+      "group": "6-10 km",
+      "n": 394,
+      "leavers": 57,
+      "attrition_rate": 0.1447
+    },
+    {
+      "group": "1-5 km",
+      "n": 632,
+      "leavers": 87,
+      "attrition_rate": 0.1377
+    }
+  ],
+  "by_promotion_gap": [
+    {
+      "group": "2-3 yrs",
+      "n": 211,
+      "leavers": 36,
+      "attrition_rate": 0.1706
+    },
+    {
+      "group": "0-1 yr",
+      "n": 938,
+      "leavers": 159,
+      "attrition_rate": 0.1695
+    },
+    {
+      "group": "6+ yrs",
+      "n": 215,
+      "leavers": 35,
+      "attrition_rate": 0.1628
+    },
+    {
+      "group": "4-5 yrs",
+      "n": 106,
+      "leavers": 7,
+      "attrition_rate": 0.066
+    }
+  ],
+  "by_num_companies": [
+    {
+      "group": "5",
+      "n": 63,
+      "leavers": 16,
+      "attrition_rate": 0.254
+    },
+    {
+      "group": "9",
+      "n": 52,
+      "leavers": 12,
+      "attrition_rate": 0.2308
+    },
+    {
+      "group": "7",
+      "n": 74,
+      "leavers": 17,
+      "attrition_rate": 0.2297
+    },
+    {
+      "group": "6",
+      "n": 70,
+      "leavers": 16,
+      "attrition_rate": 0.2286
+    },
+    {
+      "group": "1",
+      "n": 521,
+      "leavers": 98,
+      "attrition_rate": 0.1881
+    },
+    {
+      "group": "8",
+      "n": 49,
+      "leavers": 6,
+      "attrition_rate": 0.1224
+    },
+    {
+      "group": "4",
+      "n": 139,
+      "leavers": 17,
+      "attrition_rate": 0.1223
+    },
+    {
+      "group": "0",
+      "n": 197,
+      "leavers": 23,
+      "attrition_rate": 0.1168
+    },
+    {
+      "group": "2",
+      "n": 146,
+      "leavers": 16,
+      "attrition_rate": 0.1096
+    },
+    {
+      "group": "3",
+      "n": 159,
+      "leavers": 16,
+      "attrition_rate": 0.1006
+    }
+  ],
+  "overtime_n": 416,
+  "overtime_attrition_rate": 0.3053,
+  "overtime_share_of_leavers": 0.5359,
+  "leavers_annual_payroll": 13614492.0,
+  "replacement_cost_assumption": "50% of annual salary per leaver (SHRM-style planning assumption)",
+  "estimated_replacement_cost": 6807246.0,
+  "avg_tenure_stayers": 7.37,
+  "median_income": 4919.0
+}
